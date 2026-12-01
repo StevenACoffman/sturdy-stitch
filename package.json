@@ -21,7 +21,7 @@
   "homepage": "https://github.com/StevenACoffman/sturdy-stitch#readme",
   "dependencies": {
     "express": "^5.2.1",
-    "http-proxy-middleware": "^3.0.7"
+    "http-proxy-middleware": "^3.0.11"
   },
   "devDependencies": {
     "eslint": "^8.29.0",
